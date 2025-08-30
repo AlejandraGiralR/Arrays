@@ -1,0 +1,10 @@
+ARRAYS
+Arrays se presentan por corchetes []
+Se guardan los datos por posiciones empezando desde cero "0"
+contienen metodos para manipular los datos
+
+OBJETOS
+
+Se presentan por llaves {}
+se guardan los daaros por {clave:valor}
+contienen algunos metodos
